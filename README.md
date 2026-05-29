@@ -1,6 +1,5 @@
 # Baked Potatoes
 
-Learn how to make perfect baked potatoes! This recipe is simple and delicious.
 Let's practice making changes in a local Git repository and syncing those changes
 to a remote repository on GitHub. By the end, you'll have a recipe for baked
 potatoes in your own GitHub repository!
